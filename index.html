@@ -1,0 +1,353 @@
+<!--
+  Project: Portfolio Landing Page
+  Author: Odujoko Favour Oluwapelumi
+  GitHub: https://github.com/Oluwapelumi1234-creator
+  Description: Animated coming soon page with countdown and particle effects
+  Date: 22 January 2026
+-->
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Odujoko Favour Oluwapelumi | Front‑End Developer</title>
+
+  <!-- SEO -->
+  <meta name="description"
+    content="Portfolio of Odujoko Favour Oluwapelumi — Front‑End Developer and AI Builer building. Build clean, responsive, and accessible web experiences." />
+  <meta name="keywords" content="Frontend, Developer, Portfolio, HTML, CSS, JavaScript" />
+
+  <meta property="og:title" content="Odujoko Favour Oluwapelumi| Front‑End Developer" />
+  <meta property="og:description" content="Clean, responsive, and accessible web experiences." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="#" />
+
+
+  <link rel="stylesheet" href="/style.css" />
+
+</head>
+
+<body>
+
+  <!-- Header / Navbar -->
+  <header class="header">
+    <nav class="navbar container">
+
+      <div class="logo">
+        <span class="brand">OFO<span class="highlight1">.</span>
+        </span>
+      </div>
+
+      <button class="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul id="nav-menu" class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#testimonials">Testimonials </a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <div class="theme-switch" title="Toggle theme">
+            <input type="checkbox" id="theme-toggle" />
+            <label for="theme-toggle" class="switch" aria-label="Toggle dark mode"></label>
+          </div>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="section hero container observe">
+      <div class="hero__text">
+        <p class="tag">🟢 Available for work,internships & projects</p>
+        <h1>Hello, I'm <span class="highlight">Odujoko Favour Oluwapelumi</span></h1>
+        <h2 class="typing" aria-live="polite">
+          <span id="typed-role"></span>
+          <span class="caret" aria-hidden="true"></span>
+        </h2>
+        <p class="lead">A passionate Front-End Developer focused on building responsive, user-friendly, and accessible
+          websites and Crafting innovative digital experiences with cutting-edge web technologies
+          and the power of artificial intelligence</p>
+        <div class="hero__cta">
+          <a class="btn" href="#projects">View Projects</a>
+          <a class="btn btn--ghost" href="assets/CV/CV-Odujoko Favour Oluwapelumi .pdf" download>Download CV</a>
+        </div>
+      </div>
+      <picture class="hero__media">
+        <img src="/assets/img/img.jpg" alt="Portrait of Odujoko_Favour_Oluwapelumi" loading="lazy" decoding="async" />
+      </picture>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section about container observe">
+      <h2 class="section__title">About Me</h2>
+      <p>
+        I am a Front-End Developer and AI Builder with a strong foundation in HTML, CSS, JavaScript, Bootstrap and AI.
+        I enjoy transforming ideas into visually appealing and interactive web applications. I am passionate about
+        learning, coding, and problem-solving, and I constantly seek opportunities to improve my skills, explore modern
+        frameworks, and contribute to meaningful digital solutions that make an impact.
+      </p>
+      <ul class="about__highlights">
+        <li>Responsive and accessible web design</li>
+        <li>Clean and maintainable code</li>
+        <li>UI animations & modern layouts</li>
+      </ul>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section skills observe">
+      <div class="container">
+        <h2 class="section__title">Skills</h2>
+        <div class="skill-badges">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+          <span>Bootstrap</span>
+          <span>AI Literacy</span>
+          <span>Git</span>
+        </div>
+
+        <div class="skill-bars">
+          <div class="skill">
+            <label>HTML</label>
+            <div class="bar"><span data-level="100"></span></div>
+          </div>
+          <div class="skill">
+            <label>CSS</label>
+            <div class="bar"><span data-level="88"></span></div>
+          </div>
+          <div class="skill">
+            <label>Bootstrap</label>
+            <div class="bar"><span data-level="84"></span></div>
+          </div>
+          <div class="skill">
+            <label>JavaScript</label>
+            <div class="bar"><span data-level="80"></span></div>
+          </div>
+          <div class="skill">
+            <label>AI Literacy</label>
+            <div class="bar"><span data-level="75"></span></div>
+          </div>
+          <div class="skill">
+            <label>Git</label>
+            <div class="bar"><span data-level="70"></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section services observe">
+      <div class="container">
+        <h2 class="section__title"> Services</h2>
+        <div class="grid cards">
+          <article class="card">
+            <h3>(01) Web Development</h3>
+            <p>Building responsive, modern, and functional websites using HTML, CSS, JavaScript & Bootstrap.</p>
+          </article>
+          <article class="card">
+            <h3>(02) Portfolio & Business Sites</h3>
+            <p>Creating personal portfolios and business websites with focus on design and user experience.</p>
+          </article>
+          <article class="card">
+            <h3>(03) AI Literacy</h3>
+            <p>Promoting understanding and practical use of Artificial Intelligence through simple projects, interactive
+              tools, and accessible learning resources.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section projects observe">
+      <div class="container">
+        <h2 class="section__title">My Projects</h2>
+
+        <div class="filters" role="tablist" aria-label="Project filters">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="app">Apps</button>
+        </div>
+
+        <div class="grid project-grid">
+          <article class="project-card" data-cat="web">
+            <img src="/assets/img/recyclopoint.png" alt="Screenshot of Food Website" loading="lazy" />
+            <div class="project-overlay">
+              <h3>RecycloPoint – Recycling Rewards Platform
+              </h3>
+              <p>Recycling app with live pricing and rewards.
+              </p>
+              <div class="links">
+                <a href="#" target="_blank" rel="noopener">Live</a>
+                <a href="#" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-cat="app">
+            <img src="/assets/img/weather-app.png" alt="Screenshot of Weather App" loading="lazy" />
+            <div class="project-overlay">
+              <h3>Weather App</h3>
+              <p>Real‑time weather using public API.</p>
+              <div class="links">
+                <a href="#" target="_blank" rel="noopener">Live</a>
+                <a href="#" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-cat="web">
+            <img src="/assets/img/To-do-picture.png" alt="To Do WebApp" loading="lazy" />
+            <div class="project-overlay">
+              <h3>To Do WebApp</h3>
+              <p>Helping with your daily activities.</p>
+              <div class="links">
+                <a href="https://oluwapelumi1234-creator.github.io/OASISINFOBYTE-TASK-3-To-do-webapp/" target="_blank" rel="noopener">Live</a>
+                <a href="https://github.com/Oluwapelumi1234-creator/OASISINFOBYTE-TASK-3-To-do-webapp" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-cat="app">
+  <img src="/assets/img/calculator-app.png" alt="Calculator WebApp" loading="lazy" />
+  <div class="project-overlay">
+    <h3>Calculator WebApp</h3>
+    <p>Perform calculations quickly and easily.</p>
+    <div class="links">
+      <a href="https://oluwapelumi1234-creator.github.io/CodeAlpha-Calculator/" target="_blank" rel="noopener">Live</a>
+      <a href="https://github.com/Oluwapelumi1234-creator/CodeAlpha-Calculator" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</article>
+
+<article class="project-card" data-cat="web">
+  <img src="/assets/img/blog-post-website.png" alt="Blog Website" loading="lazy" />
+  <div class="project-overlay">
+    <h3>Blog Website</h3>
+    <p>Share posts and articles seamlessly online.</p>
+    <div class="links">
+      <a href="https://oluwapelumi1234-creator.github.io/Blog-Post-Website-Internship-Task-1-SAIKET-SYSTEM/" target="_blank" rel="noopener">Live</a>
+      <a href="https://github.com/Oluwapelumi1234-creator/Blog-Post-Website-Internship-Task-1-SAIKET-SYSTEM" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonials observe" id="testimonials">
+      <div class="container">
+        <h2 class="section__title">What People Say</h2>
+
+        <div class="testimonial-carousel">
+          <button class="carousel__ctrl prev" aria-label="Previous testimonial">‹</button>
+
+          <div class="carousel__track">
+            <article class="testimonial active">
+              <p>
+                “Favour is highly driven and committed to her goals. Every task assigned to her was always completed
+                with focus and determination. She has a curious and growth-oriented mindset, constantly seeking new
+                projects and challenges to work on.
+                <br>
+                If there were ten developers in a room, Favour would be the first person I would call on, because she
+                knows how to maximize every available resource to deliver results.”
+              </p>
+              <h4>— Facilitator at Gesp Yabatech</h4>
+            </article>
+
+            <article class="testimonial">
+              <p>
+                “Collaborating with Favour during the EduBridge hackathon was inspiring. She demonstrated strong
+                frontend development skills and a deep willingness to learn and improve. Her dedication, teamwork, and
+                ability to turn challenges into workable solutions made the project stronger. I would gladly work with
+                her again on future tech projects.”
+              </p>
+              <h4>— Hackathon Team Member</h4>
+            </article>
+
+            <article class="testimonial">
+              <p>
+                “Favour has successfully built and contributed to multiple web projects, demonstrating a solid
+                foundation in frontend development. She is committed, dependable, and continuously improves her skills
+                through hands-on practice. Her progress and attitude toward learning make her stand out among her peers.
+                Her AI showcase ideas are very creative.”
+              </p>
+              <h4>— Mentor, Web Development</h4>
+            </article>
+          </div>
+
+          <button class="carousel__ctrl next" aria-label="Next testimonial">›</button>
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- Contact -->
+    <section id="contact" class="section contact observe">
+      <div class="container">
+        <h2 class="section__title">Contact</h2>
+        <p class="center">Let’s connect and create something amazing together.</p>
+        <form id="contact-form" action="https://formspree.io/f/your_form_id" method="POST" class="contact__form">
+          <div class="grid form-grid">
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" required />
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" required />
+            </label>
+          </div>
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+          <button type="submit" class="btn">Send Message</button>
+          <p id="form-status" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="map">
+          <iframe title="Map"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126747.28230781202!2d3.298!3d6.5244!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103bf4b3c6577b3f%3A0xf0e3b7d2f9c9b51!2sLagos%2C%20Nigeria!5e0!3m2!1sen!2sng!4v0000000000"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Back to Top -->
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <p>© <span id="year"></span> Odujoko Favour Oluwapelumi. All rights reserved.</p>
+      <div class="socials">
+        <a href="#" aria-label="GitHub">GitHub</a>
+        <a href="https://www.linkedin.com/in/odujoko-favour-oluwapelumi-b9a67937a" aria-label="LinkedIn">LinkedIn</a>
+        <a href="mailto:officialodujokofavour@gmail.com" aria-label="Email">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <footer class="credit">
+    Built & Designed by <a href="https://github.com/Oluwapelumi1234-creator" target="_blank">
+        Odujoko Favour Oluwapelumi
+    </a>
+</footer>
+
+  <script src="/script.js" defer></script>
+</body>
+
+</html>
